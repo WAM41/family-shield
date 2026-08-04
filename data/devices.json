@@ -1,0 +1,53 @@
+{
+  "02:42:ac:11:00:02": {
+    "name": "Living Room PC",
+    "hostname": "living-room-pc",
+    "ip": "192.168.8.21",
+    "online": true,
+    "profile": "Teen",
+    "paused": false,
+    "hidden": false,
+    "blocked_categories": [
+      "gaming"
+    ],
+    "schedule": {
+      "enabled": true,
+      "block_from": "22:00",
+      "block_until": "06:00"
+    }
+  },
+  "02:42:ac:11:00:03": {
+    "name": "Child Tablet",
+    "profile": "Child",
+    "paused": false,
+    "hidden": false,
+    "blocked_categories": [
+      "social",
+      "ads"
+    ],
+    "schedule": {
+      "enabled": true,
+      "block_from": "21:00",
+      "block_until": "06:30"
+    },
+    "hostname": "child-tablet",
+    "ip": "192.168.8.34",
+    "online": true
+  },
+  "02:42:ac:11:00:04": {
+    "name": "Parent Laptop",
+    "hostname": "parent-laptop",
+    "ip": "192.168.8.50",
+    "online": false,
+    "profile": "Adult",
+    "paused": false,
+    "hidden": false,
+    "blocked_categories": [],
+    "schedule": {
+      "enabled": false,
+      "block_from": "23:00",
+      "block_until": "06:00"
+    },
+    "last_seen": "2026-08-04 10:15:00"
+  }
+}

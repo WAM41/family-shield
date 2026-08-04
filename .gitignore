@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime state. Keep only the safe demo fixture in version control.
+data/activity.json
+data/custom_categories.json
+data/custom_domains.json
+data/dns_rules.json
+data/family-shield-dnsmasq.conf
+data/*.tmp
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
